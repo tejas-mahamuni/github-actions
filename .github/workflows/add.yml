@@ -2,7 +2,7 @@ name: First Github Actions
 on: [push]
 jobs:
   build:
-    runs-on: ubantu-latest
+    runs-on: ubuntu-latest
     strategy:
       matrix:
         python-version: ["3.11", "3.12"]
